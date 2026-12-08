@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "description": "Read-only Redis inspector: keys, values of any type and INFO through named connection profiles, SSH tunnels, table/json/csv output.",
+  "homepage": "https://github.com/jeffersongoncalves/kv-rust",
+  "license": "MIT",
+  "notes": "Installs as `kv`. Run `composer global remove jeffersongoncalves/kv-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/0.1.0/kv-rust-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": ""
+    },
+    "arm64": {
+      "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/0.1.0/kv-rust-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": ""
+    }
+  },
+  "bin": "kv.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/$version/kv-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/$version/kv-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
