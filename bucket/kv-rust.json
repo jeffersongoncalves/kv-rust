@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/0.1.0/kv-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "85e75e460733ffabbe8d8f39a442b6f3e0022bf6742992577e6069c9d1ba48ca"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/kv-rust/releases/download/0.1.0/kv-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "5b42dee35e606d4afc5fe0c1e144cbd5dccaa8e5ff6da561b56aedc331119d8c"
     }
   },
   "bin": "kv.exe",
