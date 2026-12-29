@@ -1,6 +1,6 @@
 [package]
-name = "kv-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-kv-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Read-only CLI to inspect Redis (keys, values of any type, INFO) through named connection profiles with SSH tunnel support and table/json/csv output."

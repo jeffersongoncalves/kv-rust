@@ -37,7 +37,7 @@ winget install JeffersonGoncalves.KvRust
 **Cargo**
 
 ```console
-cargo install kv-rust
+cargo install jeffersongoncalves-kv-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/kv-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `kv.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
