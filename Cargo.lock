@@ -868,6 +868,22 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-kv-rust"
+version = "0.1.2"
+dependencies = [
+ "clap",
+ "dialoguer",
+ "rustls",
+ "rustls-native-certs",
+ "self-replace",
+ "self_update",
+ "serde",
+ "serde_json",
+ "terminal_size",
+ "windows-sys 0.101.0",
+]
+
+[[package]]
 name = "jni"
 version = "0.22.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -935,22 +951,6 @@ dependencies = [
  "cfg-if",
  "futures-util",
  "wasm-bindgen",
-]
-
-[[package]]
-name = "kv-rust"
-version = "0.1.1"
-dependencies = [
- "clap",
- "dialoguer",
- "rustls",
- "rustls-native-certs",
- "self-replace",
- "self_update",
- "serde",
- "serde_json",
- "terminal_size",
- "windows-sys 0.101.0",
 ]
 
 [[package]]
